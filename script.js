@@ -16,7 +16,7 @@ const botKnowledge = {
     pests: "Carrot flies and nematodes are common. Use row covers and rotate crops to reduce damage."
   },
   "eggplant": {
-    planting: "Eggplants need warm soil (>20°C) and full sun. Space plants 45–60 cm apart.",
+    planting: "Eggplants need warm soil (>20°C) and full sun. Space plants 45–60 cm apart.", 
     pests: "Flea beetles and spider mites attack leaves. Neem oil and row covers help protect young plants."
   },
   "corn": {
