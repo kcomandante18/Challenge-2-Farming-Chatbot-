@@ -14,7 +14,7 @@ const botKnowledge = {
   "carrot": {
     planting: "Carrots grow best in loose, sandy soil. Sow seeds directly, thin seedlings, and keep soil moist.",
     pests: "Carrot flies and nematodes are common. Use row covers and rotate crops to reduce damage."
-  },
+  }, 
   "eggplant": {
     planting: "Eggplants need warm soil (>20°C) and full sun. Space plants 45–60 cm apart.", 
     pests: "Flea beetles and spider mites attack leaves. Neem oil and row covers help protect young plants."
